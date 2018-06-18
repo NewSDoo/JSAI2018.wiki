@@ -3,3 +3,6 @@ Welcome to the JSAI2018 wiki!
 良い本です↓↓↓
 
 https://ljalphabeta.gitbooks.io/python-/content/
+
+
+https://deepage.net/deep_learning/2016/11/07/convolutional_neural_network.html
