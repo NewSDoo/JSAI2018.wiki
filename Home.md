@@ -8,6 +8,7 @@ https://ljalphabeta.gitbooks.io/python-/content/
 https://deepage.net/deep_learning/2016/11/07/convolutional_neural_network.html
 
 quant 多因子模型
+
 https://wizardforcel.gitbooks.io/python-quant-uqer/content/22.html
 
 https://www.gpxtrade.com/manual/
