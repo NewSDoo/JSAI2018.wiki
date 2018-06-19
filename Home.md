@@ -12,3 +12,7 @@ quant 多因子模型
 https://wizardforcel.gitbooks.io/python-quant-uqer/content/22.html
 
 https://www.gpxtrade.com/manual/
+
+联通数据商城
+
+https://mall.datayes.com/search?searchTxt=%E8%BF%9C%E6%B4%8B&lang=zh&navId=101
