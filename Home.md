@@ -21,4 +21,7 @@ Competitions
 
 https://www.kaggle.com/jpmiller/publicassistance
 
+2018/6/25 見る
+https://nnadl-ja.github.io/nnadl_site_ja/chap2.html
+
 https://nnadl-ja.github.io/nnadl_site_ja/chap2.html
