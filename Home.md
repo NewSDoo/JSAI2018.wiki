@@ -16,3 +16,6 @@ https://www.gpxtrade.com/manual/
 联通数据商城
 
 https://mall.datayes.com/search?searchTxt=%E8%BF%9C%E6%B4%8B&lang=zh&navId=101
+
+Competitions
+https://www.kaggle.com/jpmiller/publicassistance
