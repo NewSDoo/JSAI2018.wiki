@@ -25,3 +25,7 @@ https://www.kaggle.com/jpmiller/publicassistance
 https://nnadl-ja.github.io/nnadl_site_ja/chap2.html
 
 https://nnadl-ja.github.io/nnadl_site_ja/chap2.html
+
+2018/6/26
+
+https://www.tinymind.cn/articles/646
